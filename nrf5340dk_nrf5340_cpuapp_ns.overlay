@@ -21,20 +21,6 @@
 };
 
 / {
-    rgb_leds {
-        compatible = "gpio-leds";
-
-        led_red: led_red {
-            gpios = <&gpio0 5 GPIO_ACTIVE_HIGH>;
-        };
-        led_green: led_green {
-            gpios = <&gpio0 6 GPIO_ACTIVE_HIGH>;
-        };
-        led_blue: led_blue {
-            gpios = <&gpio0 7 GPIO_ACTIVE_HIGH>;
-        };
-    };
-
      servo_pwm {
         compatible = "pwm-leds";
 
